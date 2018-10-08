@@ -2,8 +2,8 @@
 
 ### Mô tả công việc
 - Chúng tôi đang tìm kiếm các ứng viên tìm năng và chịu khó nghiên cứu học hỏi để gia nhập và làm vững mạnh đội ngũ phát triển hiện tại. Ở vị trí này bạn chịu trách nhiệm cho việc xây dựng front-end/client-side của các ứng dụng web. Bạn sẽ nhận và phân tích yêu cầu từ project manager trong quá trình phát triển ứng dụng.
-- **Team leader** của công ty sẽ chia sẻ, định hướng, và cùng bạn nghiên cứu và phát triển những vấn đề về kỹ thuật và nghiệp vụ phát sinh trong quá trình phát triển phần mềm.
-- **Project manager ** sẽ nhiệt tình hướng dẫn bạn về nghiệp vụ và từng yêu cầu của ứng dụng một cách chi tiết và điều đặn.
+- **Team leader** của công ty sẽ chia sẻ, định hướng, và cùng bạn nghiên cứu và phát triển những vấn đề về kỹ thuật,kiến trúc thượng tầng, cơ sở hạ tầng phát sinh trong quá trình phát triển phần mềm.
+- **Project manager** sẽ nhiệt tình hướng dẫn bạn về nghiệp vụ cấu trúc dữ liệu và từng yêu cầu của ứng dụng một cách chi tiết và điều đặn.
 - **Các team member** sẽ cùng bạn tháo gỡ những khó khăn, hướng dẫn và giới thiệu bạn về quy trình phát triển phần mềm đặc thù của công ty ( coding standers, naming convention, documentation, coding styles,...)
 - Nếu bạn là một người ham học hỏi, chịu khó nghiên cứu cũng như có khả năng làm việc nhóm tốt thì nơi đây sẽ là một môi trường phù hợp.
 
