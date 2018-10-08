@@ -1,4 +1,4 @@
-## Công Ty TNHH Robusta Engineering Design cần tuyển [Fresher] React Frontend Engineer
+## Công Ty TNHH Robusta Engineering Design cần tuyển nhân viên thực tập phát triển ứng dụng
 
 ### Mô tả công việc và nhiệm vụ
 Chúng tôi đang tìm kiếm các ứng viên tìm năng và chịu khó nghiên cứu học hỏi để gia nhập và làm vững mạnh đội ngũ phát triển hiện tại. 
